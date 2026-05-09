@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+*.so
+*.so.*
+*.a
+*.o
+*.pyc
+__pycache__/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE
+.vscode/
+*.swp
+.github/
